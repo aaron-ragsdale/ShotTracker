@@ -1,0 +1,15 @@
+Reference,Qty,Description,Exact specification or purchasing note,Footprint,Estimated unit USD,Price basis
+U_MODULE,1,ESP32-S3 dev board,Espressif ESP32-S3-DevKitC-1-N8R8 (N16R8 alternate with matching geometry),J1/J2,15.00,Mouser researched N8R8 price; availability changes
+CAM_MODULE,1,Wide-angle OV5640 camera breakout,Adafruit product 5839 120-degree low-distortion 5 MP, J3,12.50,Adafruit researched listing
+MIC_MODULE,1,I2S MEMS microphone breakout,INMP441 3.3V with 6-wire harness,J5,2.00,Estimate
+J1 J2,2,1x22 female socket,2.54mm pitch through hole; install on BACK,Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical,0.60,Estimate
+J3,1,2x9 female socket,2.54mm pitch through hole; install on FRONT,Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical,0.70,Estimate
+J5,1,JST PH 6-pin vertical header,B6B-PH-K plus matching populated harness,Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,0.85,Estimate
+J6 J7,2,JST PH 2-pin vertical header,B2B-PH-K plus matching populated harness; optional for USB power,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,0.50,Estimate
+C1,1,47uF radial electrolytic capacitor,10V or greater; observe polarity,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,0.20,Estimate
+C2,1,100nF ceramic capacitor,Through-hole disc 2.5mm lead spacing,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,0.10,Estimate
+R1,1,100k resistor,1/4W through-hole,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,0.05,Estimate
+SW_EXT,1,SPST switch,Rated at least 2A DC; optional J7 harness,J7,0.75,Estimate
+PCB,1,2-layer carrier,88x68mm FR4 1.6mm 1oz copper,,2.00,Small-batch estimate not quoted
+POWER,1,Protected regulated 5V USB power bank,Use a capable external rechargeable power bank; no raw cells,,8.00,Estimate
+CASE_MOUNT,1,Enclosure clamp and independent safety tether,Nonconductive enclosure and hardware; design/fit to hoop before overhead use,,5.00,Estimate

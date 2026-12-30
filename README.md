@@ -2,7 +2,18 @@
 
 OpenSportSense's backboard-mounted basketball shot tracker. This repository contains designs and firmware for a camera and microphone mounted at the **top center edge of the backboard**, angled downward toward the rim.
 
-## Rev A prototype
+## Rev B prototype — rear-mounted ESP32
+
+**Use Rev B for the angled enclosure.** The camera is on the front, the ESP32-S3 sockets are on the back, and the physical header rows are mirrored. The components face outward on opposite sides. No camera wires or pin-mapping changes are needed.
+
+- [Rev B KiCad project](hardware/rev-b/ShotTracker.kicad_pro)
+- [Rev B hardware build guide and assembly orientation](hardware/rev-b/README.md)
+- [Rev B Gerber ZIP](hardware/rev-b/ShotTracker-rev-b-gerbers.zip)
+- [Rear header verification](hardware/rev-b/orientation-check.txt)
+
+Rev A below is retained as the original single-side version.
+
+## Rev A prototype (legacy)
 
 - [KiCad project](hardware/rev-a/ShotTracker.kicad_pro) (open the project from a local clone/download)
 - [Hardware build guide](hardware/rev-a/README.md)

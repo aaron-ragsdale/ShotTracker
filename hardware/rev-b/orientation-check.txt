@@ -1,0 +1,3 @@
+PASS: 44 ESP32 header pads checked; J1 and J2 reside on B.Cu, camera J3 resides on F.Cu.
+PASS: rear-view DevKit left row at x=19.42 mm, right row at x=42.28 mm, 22.86 mm spacing.
+PASS: camera socket GND and 3V3 orientation verified; GPIO mapping unchanged from Rev A.

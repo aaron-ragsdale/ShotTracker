@@ -1,0 +1,29 @@
+Connector,Pad,Function,ESP32-S3 GPIO or net
+J3,1,G,GND
+J3,2,3V,+3V3
+J3,3,SDA,14
+J3,4,SCL,13
+J3,5,HREF,12
+J3,6,VSYNC,11
+J3,7,XCLK,10
+J3,8,PCLK,9
+J3,9,D8 (driver d6),8
+J3,10,D9 (driver d7),18
+J3,11,D6 (driver d4),17
+J3,12,D7 (driver d5),16
+J3,13,D4 (driver d2),15
+J3,14,D5 (driver d3),7
+J3,15,D2 (driver d0),6
+J3,16,D3 (driver d1),5
+J3,17,PWDN,NC (breakout pulldown)
+J3,18,RESET,4
+J5,1,3V3,+3V3
+J5,2,GND,GND
+J5,3,I2S SCK,1
+J5,4,I2S WS,2
+J5,5,I2S SD,42
+J5,6,L/R,GND (left)
+J6,1,Regulated 5V IN,+5V_IN
+J6,2,GND,GND
+J7,1,Switch input,+5V_IN
+J7,2,Switch output,+5V_DEV
